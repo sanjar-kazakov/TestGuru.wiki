@@ -1,0 +1,1 @@
+https://app.diagrams.net/#Hsanjar-kazakov%2FTestGuru%2Fdev%2FUntitled%20Diagram.drawio#%7B%22pageId%22%3A%22e56a1550-8fbb-45ad-956c-1786394a9013%22%7D
