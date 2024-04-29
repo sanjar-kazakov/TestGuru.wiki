@@ -1,1 +1,1 @@
-![ER TestGuru](https://github.com/sanjar-kazakov/TestGuru/blob/test/part_five-rails_model/app/assets/images/ER%20TestGuru.jpg)
+![ER TestGuru](https://github.com/sanjar-kazakov/TestGuru/blob/master/app/assets/images/ER%20TestGuru.jpg)
